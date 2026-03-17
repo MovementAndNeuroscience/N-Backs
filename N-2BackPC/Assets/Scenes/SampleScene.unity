@@ -756,8 +756,8 @@ MonoBehaviour:
   redcapCommunicator: {fileID: 724049663}
   config: {fileID: 1112968307}
   event_name: training_block_arm_1
-  instrumentName: n2back
-  redcap_time_fieldName: n2back_time
+  instrumentName: nback
+  redcap_time_fieldName: n1back_time
 --- !u!224 &418672531 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1249510209329465594, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
@@ -3180,7 +3180,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &724049664
 Transform:
   m_ObjectHideFlags: 0
@@ -3693,10 +3693,32 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Om lidt vil du spille et tr\xE6nings spil\n\nDu f\xE5r et hjerte n\xE5r
-    du svarer rigtigt\n\nDu f\xE5r et kryds n\xE5r du svarer forkert\n\nSvar s\xE5
-    hurtigt og pr\xE6cist s\xE5 muligt\n\nTryk p\xE5 <color=green>Enter</color> for
-    at starte\n"
+  m_text: '
+
+
+
+    In a moment, you will play a practice game.
+
+    
+
+    You will
+    get a heart when you answer correctly.
+
+    
+
+    You will get a cross when
+    you answer incorrectly.
+
+    
+
+    Respond as quickly and accurately as possible.
+
+    
+
+    Press
+    <color=green>Enter</color> to start.
+
+'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -3976,7 +3998,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1112968308
 Transform:
   m_ObjectHideFlags: 0
@@ -5767,10 +5789,9 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1249510208285324552, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
       propertyPath: m_text
-      value: "Du er f\xE6rdig med tr\xE6ningen \nNu g\xE6lder det \nHusk, at svare
-        s\xE5 hurtigt og pr\xE6cist s\xE5 muligt\n\nDer vil <B>ikke</B> l\xE6ngere
-        v\xE6re hjerter og krydser \n\nTryk p\xE5 <color=green>Enter</color> for
-        at starte"
+      value: "You have finished the practice.\r\nThe real game will begin now.\n\nRemember
+        to respond as quickly and accurately as possible.\r\n\nThere will <B>no longer</B>
+        be hearts and crosses.\r\nPress <color=green>Enter</color> to start.\r"
       objectReference: {fileID: 0}
     - target: {fileID: 1249510208285324552, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
       propertyPath: m_fontSize
@@ -5838,9 +5859,22 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1249510208498853107, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
       propertyPath: m_text
-      value: "Tryk p\xE5 <B>D</B>\nhvis symbolet er det samme som det forrige.\nTryk
-        p\xE5 <B>L</B>\nhvis symbolet <B>IKKE</B> er det samme dom det forrige\n\nTryk
-        p\xE5 <color=green>Enter</color> for at forts\xE6tte\n"
+      value: 'Press <B>D</B>
+
+        if the symbol is the same as the previous
+        one.
+
+        Press <B>L</B>
+
+        if the symbol is <B>NOT</B> the same
+        as the previous one.
+
+        
+
+        Press <color=green>Enter</color>
+        to continue.
+
+'
       objectReference: {fileID: 0}
     - target: {fileID: 1249510208498853107, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
       propertyPath: m_fontSize
@@ -5920,7 +5954,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1249510208831677506, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
       propertyPath: enableREDCap
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1249510208831677506, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
       propertyPath: FeedbackHeart
@@ -5932,7 +5966,7 @@ PrefabInstance:
       objectReference: {fileID: 1033858934}
     - target: {fileID: 1249510208831677506, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
       propertyPath: enableFileSaver
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1249510208831677506, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
       propertyPath: virtualKeyboard
@@ -5988,7 +6022,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1249510208847783873, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
       propertyPath: enableREDCap
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1249510208847783873, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
       propertyPath: FeedbackHeart
@@ -6000,7 +6034,7 @@ PrefabInstance:
       objectReference: {fileID: 1033858934}
     - target: {fileID: 1249510208847783873, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
       propertyPath: enableFileSaver
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1249510208847783873, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
       propertyPath: virtualKeyboard
@@ -6104,7 +6138,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1249510209816440030, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
       propertyPath: m_text
-      value: "Indtast dit Uni-Login brugernavn\nTryk dern\xE6st p\xE5 <color=green>Enter</color>"
+      value: 'Enter your username to login
+
+        Then press <color=green>Enter</color>
+
+'
       objectReference: {fileID: 0}
     - target: {fileID: 1249510209816440030, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
       propertyPath: m_margin.x
@@ -6124,10 +6162,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1249510209908569552, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
       propertyPath: m_text
-      value: "I denne opgave kommer der forskellige symboler frem p\xE5 sk\xE6rmen
-        \xE9t ad gangen. \nDin opgave er at huske, om det symbol du ser, er det samme
-        som det forrige\n\nTryk p\xE5 <color=green>Enter</color> for at forts\xE6tte.
-        \r"
+      value: 'In this task, different symbols will appear on the screen one at a
+        time.
+
+        Your task is to remember whether the symbol you see is the
+        same as the previous one.
+
+        Press <color=green>Enter</color> to continue.
+
+'
       objectReference: {fileID: 0}
     - target: {fileID: 1249510209908569552, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
       propertyPath: m_Enabled
@@ -6215,7 +6258,7 @@ PrefabInstance:
       objectReference: {fileID: 724049663}
     - target: {fileID: 1249510210078103824, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
       propertyPath: enableREDCap
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1249510210078103824, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
       propertyPath: progressSlider
@@ -6295,7 +6338,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1249510210079922385, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
       propertyPath: enableREDCap
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1249510210079922385, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
       propertyPath: FeedbackHeart
@@ -6307,7 +6350,7 @@ PrefabInstance:
       objectReference: {fileID: 1033858934}
     - target: {fileID: 1249510210079922385, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
       propertyPath: enableFileSaver
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1249510210079922385, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
       propertyPath: virtualKeyboard
@@ -6375,7 +6418,7 @@ PrefabInstance:
       objectReference: {fileID: 1112968307}
     - target: {fileID: 1627268722437228221, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1627268722437228221, guid: 69c5f7bed7f24eb47b91f6241efd0efb, type: 3}
       propertyPath: redcapCom
